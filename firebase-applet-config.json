@@ -1,10 +1,10 @@
 {
-  "projectId": "ta-style",
-  "appId": "1:262803222101:web:5ac7826684aceb8e8feedc",
-  "apiKey": "AIzaSyBrNA7AQXk5zm5GVWd6kTzIzcu0GuOk99w",
-  "authDomain": "ta-style.firebaseapp.com",
-  "firestoreDatabaseId": "ai-studio-a34ed07a-e842-4efd-8e97-19904db769dc",
-  "storageBucket": "ta-style.firebasestorage.app",
-  "messagingSenderId": "262803222101",
-  "measurementId": ""
+  "projectId": "timer1-new",
+  "appId": "1:445930150556:web:88e30858ca24f5d647eb59",
+  "apiKey": "AIzaSyCvPrUgzcvciD9F1tLGCCm8AI2S7svPf9M",
+  "authDomain": "timer1-new.firebaseapp.com",
+  "firestoreDatabaseId": "(default)",
+  "storageBucket": "timer1-new.firebasestorage.app",
+  "messagingSenderId": "445930150556",
+  "measurementId": "G-0DSCTEEMEC"
 }
